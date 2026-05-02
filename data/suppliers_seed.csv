@@ -1,0 +1,28 @@
+parent_ticker,company_name,abn,confidence,sector,federal_exposure_estimate_pct,notes
+ASB,Austal Limited,,unverified,defence,45,Defence shipbuilding; bids via Austal Ships Pty Ltd and subsidiaries
+EOS,Electro Optic Systems Holdings Limited,,unverified,defence,55,Weapons systems and space comms; multiple bidder entities
+CDA,Codan Limited,,unverified,defence,25,Tactical comms (Defence and Border Force) plus mining tech
+DRO,DroneShield Limited,,unverified,defence,40,Counter-drone systems
+BAB,Bisalloy Steel Group Limited,,unverified,defence,35,Armour steel for AFV and naval programs
+AML3D,AML3D Limited,,unverified,defence,30,3D-printed metal parts for Defence and naval applications
+CVL,Civmec Limited,,unverified,defence,40,Heavy fabrication; Henderson WA shipyard joint venture
+ORI,Orica Limited,,unverified,defence,10,Explosives; defence munitions exposure via subsidiaries
+AVA,Ava Risk Group Limited,,unverified,defence,35,Perimeter security and intrusion detection systems
+PPK,PPK Group Limited,,unverified,defence,20,Materials science and battery tech with defence applications
+DTL,Data#3 Limited,,unverified,federal_it,30,Major federal IT integrator (ATO DTA Defence Services Australia)
+TNE,TechnologyOne Limited,,unverified,federal_it,15,ERP/SaaS to federal agencies and councils
+NXT,NEXTDC Limited,,unverified,federal_it,20,Data centre hosting for federal workloads
+MP1,Megaport Limited,,unverified,federal_it,10,Network connectivity into government data centres
+HSN,Hansen Technologies Limited,,unverified,federal_it,5,Billing software; some federal utilities and comms
+VNT,Ventia Services Group Limited,,unverified,services,35,Defence base services and federal facilities; many subsidiaries
+DOW,Downer EDI Limited,,unverified,services,20,Diversified services; rail and defence facilities
+LLC,Lendlease Group,,unverified,construction,10,Defence and embassy construction
+SVW,Seven Group Holdings Limited,,unverified,services,10,WesTrac and Beneficial Air Conditioning - defence-adjacent
+SSM,Service Stream Limited,,unverified,telco,40,NBN field services; telco and utility infrastructure
+NRW,NRW Holdings Limited,,unverified,construction,10,Civil construction; some federal exposure
+MND,Monadelphous Group Limited,,unverified,construction,10,Engineering services; defence facilities work
+SXE,Southern Cross Electrical Engineering Limited,,unverified,construction,15,Electrical services for defence and infra
+ALQ,ALS Limited,,unverified,services,10,Lab and testing services; CSIRO and DSTG work
+JLG,Johns Lyng Group Limited,,unverified,services,15,Building services; government disaster recovery work
+PNV,PolyNovo Limited,,unverified,defence,15,Burn and wound care; Defence medical contracts
+MAH,Macmahon Holdings Limited,,unverified,services,5,Mining services; minor federal exposure
