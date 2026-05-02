@@ -42,7 +42,7 @@ class Supplier(Base):
 
     __tablename__ = "suppliers"
 
-    abn: Mapped[str] = mapped_column(String(11), primary_key=True)
+    abn: Mapped[str] = mapped_column(String(32), primary_key=True)
     name: Mapped[str] = mapped_column(Text, nullable=False)
     parent_ticker: Mapped[Optional[str]] = mapped_column(String(10), nullable=True)
     parent_entity: Mapped[Optional[str]] = mapped_column(Text, nullable=True)
@@ -96,7 +96,7 @@ class Contract(Base):
     category_unspsc: Mapped[Optional[str]] = mapped_column(String(20), nullable=True)
     procurement_method: Mapped[Optional[str]] = mapped_column(Text, nullable=True)
     supplier_abn: Mapped[Optional[str]] = mapped_column(
-        String(11), ForeignKey("suppliers.abn"), nullable=True
+        String(32), ForeignKey("suppliers.abn"), nullable=True
     )
     supplier_name_raw: Mapped[str] = mapped_column(Text, nullable=False)
     is_amendment: Mapped[bool] = mapped_column(
